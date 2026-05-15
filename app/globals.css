@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* 博客正文样式 */
+.prose h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+.prose h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+.prose p {
+  margin-bottom: 1.25rem;
+  line-height: 1.8;
+  color: #374151;
+}
+.prose ul,
+.prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+.prose li {
+  margin-bottom: 0.5rem;
+  line-height: 1.8;
+  color: #374151;
+}
+.prose a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+.prose blockquote {
+  border-left: 3px solid #2563eb;
+  padding: 0.5rem 1rem;
+  margin: 1.5rem 0;
+  color: #6b7280;
+}
+.prose code {
+  background: #f3f4f6;
+  padding: 0.15em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+  font-family: "SF Mono", "Consolas", monospace;
+}
+.prose pre {
+  background: #1f2937;
+  color: #e5e7eb;
+  padding: 1.25rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.prose pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}
